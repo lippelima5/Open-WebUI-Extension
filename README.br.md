@@ -4,6 +4,8 @@
 
 Faça perguntas sobre uma página ou um trecho selecionado sem sair da aba. A extensão abre sua instância do [Open WebUI](https://github.com/open-webui/open-webui) no painel lateral do Chrome e mantém uma conversa por aba.
 
+![Receita de espaguete ao pesto para duas pessoas no Chrome e lista de compras para seis no painel lateral do Open WebUI](docs/side-panel.webp)
+
 Este projeto é independente e não tem vínculo com a equipe do Open WebUI. A interface da extensão está em português do Brasil.
 
 ## Instalação

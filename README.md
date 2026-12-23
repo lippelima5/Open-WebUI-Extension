@@ -4,6 +4,8 @@
 
 Ask questions about a page or a selected passage without leaving the tab. This Chrome extension opens your own [Open WebUI](https://github.com/open-webui/open-webui) instance in the side panel and keeps a separate conversation for each tab.
 
+![A pesto spaghetti recipe for two in Chrome and a shopping list scaled to six people in the Open WebUI side panel](docs/side-panel.webp)
+
 This is an independent project, unaffiliated with the Open WebUI team. The extension interface is in Brazilian Portuguese.
 
 ## Install
