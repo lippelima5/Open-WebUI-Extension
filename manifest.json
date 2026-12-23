@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Painel lateral para Open WebUI",
+  "version": "1.1.0",
+  "homepage_url": "https://github.com/lippelima5/Open-WebUI-Extension",
+  "minimum_chrome_version": "116",
+  "description": "Abra uma conversa por aba no Open WebUI. Inclua a página ou o trecho selecionado na primeira mensagem.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Novo chat com esta página"
+  },
+  "permissions": ["sidePanel", "activeTab", "scripting", "storage"],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "http://[::1]/*"
+  ],
+  "options_page": "config.html",
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+O"
+      }
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-src https: http:"
+  }
+}

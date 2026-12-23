@@ -1,0 +1,21 @@
+# Generated extension and packages
+/out/
+*.zip
+*.crx
+*.pem
+*.key
+*.p12
+.env
+.env.*
+
+# Local development
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+*.log
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

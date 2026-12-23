@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Open WebUI</title>
+    <link rel="stylesheet" href="ui.css" />
+    <script type="module" src="painel.js"></script>
+  </head>
+  <body class="panel">
+    <header>
+      <b>Open WebUI</b><span id="host"></span>
+      <button
+        class="icon"
+        id="new"
+        title="Novo chat com a aba atual"
+        aria-label="Novo chat com a aba atual"
+      >
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M13 5H6a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-7M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5Z"
+          />
+        </svg>
+      </button>
+      <button class="icon" id="open" title="Abrir em nova aba" aria-label="Abrir em nova aba">
+        <svg viewBox="0 0 24 24">
+          <path d="M14 4h6v6M20 4 10 14M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" />
+        </svg>
+      </button>
+      <button class="icon" id="settings" title="Configurações" aria-label="Configurações">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 7h6m4 0h6M4 17h10m4 0h2" />
+          <circle cx="12" cy="7" r="2.5" />
+          <circle cx="16" cy="17" r="2.5" />
+        </svg>
+      </button>
+    </header>
+    <div id="notice" role="status" hidden></div>
+    <div id="stage">
+      <section id="cover" class="busy" aria-live="polite">
+        <img src="icons/128.png" alt="" />
+        <h2 id="heading">Abrindo o Open WebUI…</h2>
+        <p id="details"></p>
+        <button class="primary" id="go" hidden></button>
+        <button class="outline" id="retry" hidden>Tentar novamente</button>
+      </section>
+    </div>
+    <div id="strip" hidden>
+      <button id="info" title="Revisar o conteúdo da página">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="16" rx="3" />
+          <path d="M3 9h18M7 14h7m-7 3h4" />
+        </svg>
+        <span><b id="title"></b><small id="meta"></small></span>
+      </button>
+      <button class="icon" id="refresh" title="Atualizar conteúdo" aria-label="Atualizar conteúdo">
+        <svg viewBox="0 0 24 24">
+          <path d="M20 5v6h-6M4 19v-6h6M20 11a8 8 0 0 0-14-4M4 13a8 8 0 0 0 14 4" />
+        </svg>
+      </button>
+      <button class="icon" id="remove" title="Remover da mensagem" aria-label="Remover da mensagem">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></svg>
+      </button>
+    </div>
+    <dialog id="preview">
+      <h2 id="name"></h2>
+      <p id="source"></p>
+      <div id="summary"></div>
+      <p id="explain"></p>
+      <pre id="body"></pre>
+      <button class="link" id="expand" hidden></button>
+      <button class="link" id="whole" hidden>Usar a página inteira</button>
+      <section id="visual">
+        <button class="outline" id="captureImage">Capturar área visível</button>
+        <small id="visualNote">Use uma captura para mostrar gráficos e imagens ao modelo.</small>
+        <img id="screen" alt="Prévia da área visível da aba" hidden />
+        <div id="visualActions" hidden>
+          <button class="outline" id="cancelImage">Descartar</button>
+          <button class="primary" id="attachImage">Anexar ao chat</button>
+        </div>
+        <p id="visualStatus" role="status"></p>
+      </section>
+      <footer>
+        <button class="outline" id="detach">Remover</button
+        ><button class="primary" id="close">Fechar prévia</button>
+      </footer>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Painel lateral do Open WebUI</title>
+    <link rel="icon" href="icons/48.png" />
+    <link rel="stylesheet" href="ui.css" />
+    <script type="module" src="config.js"></script>
+  </head>
+  <body class="setup">
+    <main>
+      <img class="mark" src="icons/128.png" alt="" />
+      <h1>Conectar ao Open WebUI</h1>
+      <form>
+        <label for="server">Endereço do servidor</label>
+        <input
+          id="server"
+          type="text"
+          inputmode="url"
+          required
+          placeholder="https://chat.exemplo.com"
+          spellcheck="false"
+          autocomplete="off"
+          autofocus
+        />
+        <p id="error" role="alert" hidden></p>
+        <button class="primary" id="connect">Continuar</button>
+      </form>
+      <p id="result" hidden role="status"></p>
+      <div class="tip">
+        <span>Novo chat com a aba atual</span>
+        <span><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>O</kbd></span>
+      </div>
+      <small
+        >A primeira mensagem inclui o conteúdo da página ou da seleção, com links e referências de
+        imagens. Revise ou remova antes de enviar.</small
+      >
+      <details>
+        <summary>Configurações avançadas</summary>
+        <label class="check"
+          ><input type="checkbox" id="polling" checked /> Iniciar a conexão por HTTP polling</label
+        >
+        <small>Desmarque para usar o transporte padrão do servidor.</small>
+      </details>
+      <button id="forget" class="link" hidden>Desconectar servidor</button>
+    </main>
+  </body>
+</html>
